@@ -1,13 +1,14 @@
 {
     "name": "opencontent/ftcoopcovid",
-    "description": "ftcoopcovid",
-    "type": "ezpublish-legacy-extension",
+    "description": "ftcoopcovid Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "minimum-stability": "dev",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "ftcoopcovid"
     }
 }
